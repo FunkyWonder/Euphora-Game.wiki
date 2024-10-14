@@ -25,6 +25,6 @@ You are now spawned in the first level. Your goal in each level is to go to the 
 That's all for now, download the game and start playing! 
 
 P.S.
-\\ Make sure you have the .exe and the .pck file in the same folder. 
-\\ There might be a level in the ice world without a working door. I am not sure if that is fixed in this release. 
-\\ Made with Godot Engine for a school project. 
+- Make sure you have the .exe and the .pck file in the same folder. 
+- There might be a level in the ice world without a working door. I am not sure if that is fixed in this release. 
+- Made with Godot Engine for a school project. 
