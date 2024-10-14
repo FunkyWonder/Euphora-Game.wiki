@@ -5,7 +5,7 @@ Euphora is a 2d platformer with multiple worlds and levels. The level order is r
 ## Quick playthrough guide: 
 
 ### Controls: 
-- W/Arrow-Up: Jump 
+- W/Arrow-Up/Spacebar: Jump 
 - A/Arrow-Left: Move left
 - D/Arrow-Right: Move right 
 
@@ -27,4 +27,5 @@ That's all for now, download the game and start playing!
 P.S.
 - Make sure you have the .exe and the .pck file in the same folder. 
 - There might be a level in the ice world without a working door. I am not sure if that is fixed in this release. 
+- The game will always show on top of all other programs and you can't alt-tab out. This is a known issue. 
 - Made with Godot Engine for a school project. 
